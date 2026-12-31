@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the technical report when referring to these results."
+type: dataset
+title: "Video Consistency with SenSa on ORBIA v1.1"
+authors:
+  - family-names: Djigo
+    given-names: Gary
+date-released: "2026-12-31"
+repository-code: "https://github.com/sensa-jepa/sensa-orbia"
+url: "https://github.com/sensa-jepa/sensa-orbia"
+abstract: >-
+  SenSa scored 63.81 overall and 88.85 for generated-content persistence on 720 video cases. This study compares the six dimensions across 35 entries and reconstructs the overall score.
+keywords:
+  - SenSa
+  - ORBIA
+  - video generation
+  - world models
+  - computer vision
+preferred-citation:
+  type: report
+  title: "Video Consistency with SenSa on ORBIA v1.1"
+  authors:
+    - family-names: Djigo
+      given-names: Gary
+  year: 2026
+  month: 12
+  date-published: "2026-12-31"
+  pages: 2
+  url: "https://github.com/sensa-jepa/sensa-orbia/blob/main/SenSa-ORBIA.pdf"

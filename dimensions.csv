@@ -1,0 +1,7 @@
+tier,measure,weight_pct
+T1,control,25
+T2,quality,25
+T3,preservation,10
+T4,persistence,10
+T5,consistency,10
+T6,stability,20
