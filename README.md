@@ -4,7 +4,6 @@
   <a href="SenSa-ORBIA.pdf"><b>Technical report</b></a> &nbsp;·&nbsp;
   <a href="https://orbia-bench.github.io/#leaderboard">Official leaderboard</a> &nbsp;·&nbsp;
   <a href="results.csv">Results CSV</a> &nbsp;·&nbsp;
-  <a href="#verification">Verification</a> &nbsp;·&nbsp;
   <a href="CITATION.cff">Cite this study</a>
 </p>
 
@@ -41,21 +40,6 @@ Overall = (71.42 × 54.61)^0.25 × (73.73 × 88.85 × 67.52)^0.10 × 51.61^0.20
 ```
 
 Two diagnostics provide additional context. SenSa reached both revisit checkpoints in **68.8%** of cases. Tail quality was **0.00** for the lowest-scoring tenth of five-second windows. Neither diagnostic receives a separate weight in the six-term calculation.
-
-## Verification
-
-Run the following commands with Python 3.10 or later. The first check works offline using the Python standard library. The second reads the organizer’s public leaderboard over HTTPS.
-
-```sh
-git clone https://github.com/sensa-jepa/sensa-orbia.git
-cd sensa-orbia
-python -I -B verify.py
-python -I -B verify.py --live
-```
-
-The [checker](verify.py) verifies the archived files, reconstructs the overall score and derives the ranks from the comparison counts. Online mode checks all nine SenSa values and recalculates ranks and medians from the live table. It does not rerun the video models or the ORBIA evaluator.
-
-[SHA256SUMS](SHA256SUMS) records the file checksums for this snapshot. Later changes to the leaderboard can affect live rankings.
 
 ## Sources and related work
 
